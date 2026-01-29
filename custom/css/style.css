@@ -1,0 +1,333 @@
+@charset "utf-8";
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    color: #222;
+    background-color: #FFF8EC;
+}
+
+
+/* ====================
+  ヘッダー
+==================== */
+header {
+    text-align: center;
+    padding: 0 0 60px;
+    width: 100%;
+}
+
+.logo {
+    background-color: #1E0A00;
+    color: #fff;
+    font-family: "Island Moments";
+    padding: 20px 0;
+    font-size: 36px;
+    font-weight: normal;
+}
+
+.copy {
+    margin: 0 auto;
+    /* max-width: 83%; */
+    background: url(../assets/header.png) top / cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 481px;
+    text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.copy h1 {
+    font-size: 36px;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 32px;
+    line-height: 1.4;
+}
+
+.copy p {
+    font-size: 16px;
+    color: #fff;
+    line-height: 1.75;
+    margin-bottom: 5px;
+}
+
+
+/* ====================
+  メインセクション
+==================== */
+section {
+    max-width: 83%;
+    margin: 150px auto;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-label {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.section-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #000;
+}
+
+
+/* ====================
+  ボタン
+==================== */
+.btn-detail {
+    border-radius: 5px;
+    background: #541C00;
+    color: #fff;
+    margin: 40px auto 0;
+    width: 180px;
+    height: 50px;
+    padding: 0 40px;
+    display: block;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.btn-detail:hover {
+    background-color: #f0f7ff;
+}
+
+
+/* ====================
+  理由カード
+==================== */
+.reason-cards {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 40px;
+    justify-content: center;
+}
+
+.card-reason {
+    background: url(https://placehold.jp/9197ee/ffffff/400x300.png?text=bg-img) center top / cover no-repeat;
+    width: 380px;
+    min-height: 280px;
+    text-align: center;
+    padding: 20px 0;
+    border-radius: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: center; */
+    position: relative;
+    border-radius: 10px;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+}
+
+#reason-cards-1 {
+    background: url(../assets/li\ .sec-item.png);
+}
+
+#reason-cards-2 {
+    background: url(../assets/li\ .sec-item\ \(1\).png);
+}
+
+#reason-cards-3 {
+    background: url(../assets/li\ .sec-item\ \(2\).png);
+}
+
+.card-reason-number {
+    font-size: 60px;
+    font-weight: bold;
+    color: #999;
+}
+
+.card-reason-text {
+    font-size: 18px;
+    color: #000;
+    font-weight: bold;
+    line-height: 1.5;
+    position: absolute;
+    bottom: 45px;
+}
+
+
+/* ====================
+  機能カード
+==================== */
+.func-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px 30px;
+    margin-bottom: 40px;
+}
+
+.card-func {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    border-radius: 10px;
+    border: 3px solid #541C00;
+    background: #FFEFE4;
+}
+
+.func-cards .large {
+    width: 565px;
+    padding: 30px 40px;
+}
+
+.func-cards .small {
+    width: 366px;
+    padding: 30px;
+}
+
+.card-func-icon {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    color: #999;
+}
+
+.card-func.small .card-func-icon {
+    width: 100px;
+    height: 100px;
+}
+
+.card-func-text {
+    flex: 1;
+}
+
+.card-func-text h3 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #1571da;
+    margin-bottom: 18px;
+}
+
+.card-func-text p {
+    font-size: 16px;
+    color: #000;
+    line-height: 1.75;
+}
+
+
+/* ====================
+  企業ロゴ
+==================== */
+.logo-corp-cards {
+    border: 2px solid #f2f2f2;
+    padding: 60px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px 20px;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.card-logo {
+    width: 150px;
+    height: 60px;
+    object-fit: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    color: #999;
+}
+
+
+/* ====================
+  採用カード
+==================== */
+.recruit-cards {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 40px;
+    justify-content: center;
+}
+
+.card-recruit {
+    width: 380px;
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+}
+
+.card-recruit-img {
+    height: 200px;
+    object-fit: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    color: #999;
+}
+
+.card-recruit-content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.card-recruit-title {
+    font-size: 20px;
+    color: #1571da;
+    font-weight: bold;
+    height: 28px;
+    display: flex;
+    align-items: center;
+}
+
+.card-recruit-company {
+    font-size: 16px;
+    color: #222;
+    font-weight: bold;
+    height: 28px;
+    display: flex;
+    align-items: center;
+}
+
+.card-recruit-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 0;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.card-recruit-info dt {
+    width: 6em;
+    font-weight: normal;
+    color: #333;
+}
+
+.card-recruit-info dd {
+    width: calc(100% - 6em);
+    font-weight: bold;
+    color: #000;
+}
+
+
+/* ====================
+  フッター
+==================== */
+footer {
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 14px;
+}
